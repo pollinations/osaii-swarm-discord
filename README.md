@@ -31,7 +31,6 @@ The user still sees Pollinations' consent UI and can review, change, or deny the
 Requires Node.js 18+ and a Discord application/bot.
 
 ```bash
-cd apps/discord-bots/osaii-swarm
 npm ci
 cp .env.example .env
 ```
@@ -81,3 +80,7 @@ npm test
 ```
 
 No dashboard, copied system prompt, replacement agent implementation, or server-side conversation database is included.
+
+## Credits
+
+[fkom13](https://github.com/fkom13) contributed this adapter in [pollinations/pollinations#14325](https://github.com/pollinations/pollinations/pull/14325).
